@@ -38,7 +38,7 @@
     "vue-scrollto": "^2.20.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.17.12",
+    "@babel/core": "^7.29.6",
     "@babel/eslint-parser": "^7.17.0",
     "@babel/preset-env": "^7.18.2",
     "@pinia/testing": "^0.0.12",
